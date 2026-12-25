@@ -25,6 +25,18 @@
 
 ---
 
+## 使用结果实例库（Showcase）
+
+想直接看这套 Skill 真实跑出来的最终交付长什么样？请进入 [**`examples/` 使用结果实例库**](examples/README.md)：
+
+| 实例名称 | 检索与筛选规模 | 核心产物特性 | 预览入口 |
+|---|---|---|---|
+| **EEG 控制机械手｜PRISMA-ScR 范围综述交互文献库** | 跨 Scopus / WoS / PubMed / IEEE / CNKI 原始检索 **17,406** 条 → 去重筛选 **8,849** 条 → 纳入 **301 篇**（283 核心实物/在线 + 18 虚拟闭环）+ 18 篇邻近综述参考（E7） | 纯离线单文件交互网页：支持 8 维联动筛选、本地收藏夹与笔记、CSV/MD/JSON 导出、PRISMA 统计图、6 大痛点框架与 7 大候选课题；每条文献贯通稳定 `record_id` 与来源标注 | [🌐 在线交互预览](https://akphze.github.io/nwpu-lit-access/examples/eeg-hand-prisma-review/) · [📄 样例说明](examples/README.md) · [💾 单文件下载](examples/eeg-hand-prisma-review/index.html) |
+
+> **提示**：由于 GitHub 默认将 `.html` 渲染为源码视图，建议直接点击上方**「在线交互预览」**体验完整交互界面，或下载 `index.html` 后双击浏览器离线打开。
+
+---
+
 ## 端到端工作流
 
 ```mermaid
@@ -111,13 +123,17 @@ nwpu-lit-access/
 │   ├── probe_access.py                  # WebVPN → Library → DB 因果链时序与能力闸门（退出码 0/2/3）
 │   ├── lit_pipeline.py                  # prepare / resolve / download / attach / export / corpus / audit
 │   └── zotero_import.py                 # Zotero v3 API（本地/Web）父子条目与 PDF 附件幂等上传器
-└── assets/                              # 第 4 层：结构化交付模板（倒逼按证据填空，减少幻觉）
-    ├── review-plan.md                   # 综述协议、RQ—比较—输出映射与变更日志模板
-    ├── review-ledgers.md                # 检索/筛选/关系映射/代码本/结局长表/转换链/质量评价字段规范
-    ├── paper-note.md                    # 单篇文献结构化笔记模板（区分物理 PDF 页与印刷页）
-    ├── manuscript-plan.md               # 文章主线、RQ 章节映射、段落论断、图表分母与定稿核对表
-    ├── records.example.json             # 规范 JSON 输入样例
-    └── icon.svg                         # 技能图标
+├── assets/                              # 第 4 层：结构化交付模板（倒逼按证据填空，减少幻觉）
+│   ├── review-plan.md                   # 综述协议、RQ—比较—输出映射与变更日志模板
+│   ├── review-ledgers.md                # 检索/筛选/关系映射/代码本/结局长表/转换链/质量评价字段规范
+│   ├── paper-note.md                    # 单篇文献结构化笔记模板（区分物理 PDF 页与印刷页）
+│   ├── manuscript-plan.md               # 文章主线、RQ 章节映射、段落论断、图表分母与定稿核对表
+│   ├── records.example.json             # 规范 JSON 输入样例
+│   └── icon.svg                         # 技能图标
+└── examples/                            # 使用结果实例库（真实任务端到端交付样例）
+    ├── README.md                        # 实例库索引与指标说明
+    └── eeg-hand-prisma-review/
+        └── index.html                   # EEG 控制机械手 PRISMA-ScR 交互文献库（离线单文件）
 ```
 
 ---
