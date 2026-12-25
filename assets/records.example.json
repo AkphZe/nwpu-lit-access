@@ -1,0 +1,17 @@
+[
+  {
+    "title": "示例记录：请替换为真实文献元数据后使用",
+    "doi": "",
+    "authors": [{"firstName": "", "lastName": "示例作者"}],
+    "year": "2026",
+    "item_type": "journalArticle",
+    "journal": "",
+    "abstract": "",
+    "url": "",
+    "source": "Scopus",
+    "source_id": "replace-with-source-id",
+    "pdf_candidates": [
+      {"url": "https://example.org/replace-with-real-pdf-url", "route": "unknown", "method": "browser", "allowed": false}
+    ]
+  }
+]

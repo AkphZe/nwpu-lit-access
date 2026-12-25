@@ -1,0 +1,13 @@
+interface:
+  display_name: "NPU 校园订阅优先文献工作流"
+  short_description: "先登录学校 WebVPN，再从图书馆进入 Scopus/WoS 检索、下载与综述"
+  default_prompt: "用 $nwpu-lit-access 先打开学校 WebVPN 让我登录，再从图书馆进入 Scopus 和 WoS，确认就绪后检索文献、优先下载学校订阅全文，并按我的目标整理或写综述。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
+  allow_implicit_invocation: true

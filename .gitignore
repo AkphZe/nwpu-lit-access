@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Runtime / project state (never commit personal sessions, PDFs, or local secrets)
+state/
+pdfs/
+corpus/
+exports/
+zotero-import/
+*.lock
+.pipeline.lock
+manifest.json
+zotero-state.json
+zotero-report.json
+citation_audit.json
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
