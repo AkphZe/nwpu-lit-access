@@ -31,7 +31,7 @@
 
 | 实例名称 | 检索与筛选规模 | 核心产物特性 | 预览入口 |
 |---|---|---|---|
-| **EEG 控制机械手｜PRISMA-ScR 范围综述交互文献库** | 跨 Scopus / WoS / PubMed / IEEE / CNKI 原始检索 **17,406** 条 → 去重筛选 **8,849** 条 → 纳入 **301 篇**（283 核心实物/在线 + 18 虚拟闭环）+ 18 篇邻近综述参考（E7） | 纯离线单文件交互网页：支持 8 维联动筛选、本地收藏夹与笔记、CSV/MD/JSON 导出、PRISMA 统计图、6 大痛点框架与 7 大候选课题；每条文献贯通稳定 `record_id` 与来源标注 | [🌐 在线交互预览](https://akphze.github.io/nwpu-lit-access/examples/eeg-hand-prisma-review/) · [📄 样例说明](examples/README.md) · [💾 单文件下载](examples/eeg-hand-prisma-review/index.html) |
+| **EEG 控制机械手｜PRISMA-ScR 范围综述交互式看板与文献库** | 跨 Scopus / WoS / IEEE / PubMed / CNKI 五库检出 **17,406** 条 → 二次精确去重 **7,730** 篇 → **241 篇** Tier 1 核心纳入（含 77 篇实体人因实证）+ **460 篇**次级/待核实；缺失题名自动补全 **124/125**，基准文献 **3/3** 召回 | 纯离线单文件交互看板：含 PRISMA-ScR 流程图与统计、操作全链路 5 环节痛点地图、7 大候选课题、81 篇核心精读提取与 705 篇全量检索库 | [🌐 在线交互预览](https://akphze.github.io/nwpu-lit-access/examples/eeg-hand-prisma-review/) · [📄 样例说明](examples/README.md) · [💾 单文件下载](examples/eeg-hand-prisma-review/index.html) |
 
 > **提示**：由于 GitHub 默认将 `.html` 渲染为源码视图，建议直接点击上方**「在线交互预览」**体验完整交互界面，或下载 `index.html` 后双击浏览器离线打开。
 
@@ -139,7 +139,7 @@ nwpu-lit-access/
 └── examples/                            # 使用结果实例库（真实任务端到端交付样例）
     ├── README.md                        # 实例库索引与指标说明
     └── eeg-hand-prisma-review/
-        ├── index.html                   # EEG 控制机械手 PRISMA-ScR 交互文献库（离线单文件）
+        ├── index.html                   # EEG 控制机械手 PRISMA-ScR 交互式看板与文献库（离线单文件）
         └── project-structure.png        # 真实项目 00→07 分阶段产出目录结构截图
 ```
 
