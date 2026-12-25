@@ -35,6 +35,12 @@
 
 > **提示**：由于 GitHub 默认将 `.html` 渲染为源码视图，建议直接点击上方**「在线交互预览」**体验完整交互界面，或下载 `index.html` 后双击浏览器离线打开。
 
+**真实项目运行目录产出示例（外部 `--project` 目录按阶段自动归档，`00`→`07` 全流程可追溯）：**
+
+<p align="left">
+  <img src="examples/eeg-hand-prisma-review/project-structure.png" alt="EEG机械手项目5大数据库检索与PRISMA综述产出目录结构" width="300" />
+</p>
+
 ---
 
 ## 端到端工作流
@@ -133,7 +139,8 @@ nwpu-lit-access/
 └── examples/                            # 使用结果实例库（真实任务端到端交付样例）
     ├── README.md                        # 实例库索引与指标说明
     └── eeg-hand-prisma-review/
-        └── index.html                   # EEG 控制机械手 PRISMA-ScR 交互文献库（离线单文件）
+        ├── index.html                   # EEG 控制机械手 PRISMA-ScR 交互文献库（离线单文件）
+        └── project-structure.png        # 真实项目 00→07 分阶段产出目录结构截图
 ```
 
 ---
